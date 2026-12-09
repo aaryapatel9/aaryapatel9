@@ -94,8 +94,13 @@ OPEN_TO  = "Open to discussing relevant opportunities"
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-2EA043?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/24bam003/)
+<h3 align="center">LeetCode Contributions</h3>
 
+<p align="center">
+  <a href="https://leetcode.com/u/24bam003/">
+    <img src="https://leetcode-calander-svg.vercel.app/24bam003" width="100%" alt="LeetCode Contributions"/>
+  </a>
+</p>
 </div>
 
 <br>
