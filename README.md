@@ -114,7 +114,7 @@ OPEN_TO  = "Open to discussing relevant opportunities"
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aaryapatel9&bg_color=0D1117&color=2EA043&line=2EA043&point=2EA043&area=true&area_color=2EA043&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aaryapatel9&bg_color=0D1117&color=2EA043&line=2EA043&point=2EA043&area=true&area_color=2EA043&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
 
 </div>
 
