@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:2EA043&height=200&section=header&text=AARYA%20PATEL&fontSize=52&fontColor=2EA043&fontAlignY=40&desc=AI/ML%20Engineer%20in%20the%20Making&descAlignY=62&descSize=18&descColor=C9D1D9&animation=fadeIn" width="100%"/>
+# A A R Y A &nbsp; P A T E L
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=2EA043&background=0D1117&center=true&vCenter=true&width=650&lines=%24+whoami;Aarya+Patel+%E2%80%94+AI%2FML+Engineer+in+progress;%24+cat+stack.txt;Python+%7C+PyTorch+%7C+TensorFlow+%7C+FastAPI+%7C+React;%24+echo+%22Always+learning%2C+always+building%22" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=Building+intelligence+into+software.;From+Machine+Learning+to+Agentic+AI.;Curiosity.+Code.+Impact." alt="Typing SVG"/>
 
+<br/>
+<br>
 <br>
 
 ![Degree](https://img.shields.io/badge/B.Tech-AI%20/ML-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
@@ -32,40 +34,40 @@ AI/ML undergraduate currently pursuing my B.Tech in Artificial Intelligence & Ma
 projects involving job market analytics, emotion detection, and intelligent recommendation systems with strong focus on practical deployment and data-driven solutions. Still early in the journey, still shipping.
 
 ```bash
-ROLE     = "AI/ML Undergraduate Engineer"
+ROLE     = "AI/ML Engineer"
 EXP      = "B.Tech AI/ML, Nirma University (2024–2028)"
-STACK    = "Python · C++ · TypeScript · PyTorch · TensorFlow · scikit-learn · FastAPI · React"
-OPEN_TO  = "Open to discussing relevant opportunities"
+OPEN_TO  = "Open to internships and discussing relevant opportunities"
 ```
 
 <br>
 
-### `$ ls ~/skills`
+### `$ ls ~/toolkit`
 
 <div align="center">
 
-![Languages](https://skillicons.dev/icons?i=python,cpp,ts,js&theme=dark)
+<h4>Languages</h4>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,javascript,c,cpp&theme=dark" height="48" />
 
 <br>
 
-![AI/ML & Backend](https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,react,postgres,git&theme=dark)
+<h4>AI / ML</h4>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,scikitlearn,opencv,langchain,huggingface&theme=dark" height="48" />
+
+<br>
+
+<h4>Web & Databases</h4>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nextjs,nodejs,react,prisma,redis,fastapi,postgresql&theme=dark" height="48" />
+
+<br>
+
+<h4>Cloud & Deployment</h4>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ecs,docker,vercel,streamlit&theme=dark" height="48" />
 
 </div>
-
-<br>
-
-### `$ cat expertise.md`
-
-| Domain | Proficiency | Details |
-|---|---|---|
-| Python | Advanced | Primary language for ML workflows, scripting, backend logic |
-| Machine Learning | Intermediate | PyTorch, TensorFlow, scikit-learn |
-| Backend Development | Intermediate | FastAPI, REST APIs, PostgreSQL |
-| C++ | Intermediate | Core language, DSA & problem solving |
-| Frontend | Beginner–Intermediate | React, TypeScript, JavaScript |
-| Databases | Intermediate | PostgreSQL, SQL |
-
-<br>
 
 ### `$ cat achievements.md`
 
@@ -73,7 +75,7 @@ OPEN_TO  = "Open to discussing relevant opportunities"
 
 | Achievement | Detail |
 |---|---|
-|  Academic Performance | 8.27 CGPA — B.Tech AI/ML, Nirma University |
+|  Academic Performance | 8.27 CGPA|
 |  Problem Solving | 300+ problems solved on LeetCode |
 
 </div>
@@ -129,9 +131,9 @@ OPEN_TO  = "Open to discussing relevant opportunities"
 
 ```yaml
 current_focus:
-  learning: "GenAI, Agentic AI & Deep Learning concepts"
+  learning: "GenAI and Agentic AI"
   building: "New AI/ML projects"
-  open_to: "Open to discussing relevant opportunities"
+  open_to: "Open to internships and relevant opportunities"
 ```
 
 <br>
@@ -145,8 +147,6 @@ current_focus:
 [![Email](https://img.shields.io/badge/Email-2EA043?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelaaryar@gmail.com)
 
 <br>
-
-<i>"Still compiling. No errors yet."</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2EA043&height=120&section=footer" width="100%"/>
 
