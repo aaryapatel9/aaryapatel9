@@ -111,6 +111,8 @@ OPEN_TO  = "Open to internships and discussing relevant opportunities"
 
 <div align="center">
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aaryapatel9&theme=dark&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&icon_color=2EA043)
+
 <img src="https://streak-stats.demolab.com/?user=aaryapatel9&theme=dark&hide_border=true&background=0D1117&stroke=2EA043&ring=2EA043&fire=2EA043&currStreakLabel=2EA043&sideLabels=C9D1D9&sideNums=C9D1D9&dates=C9D1D9" width="49%"/>
 
 </div>
