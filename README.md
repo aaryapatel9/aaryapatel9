@@ -47,27 +47,45 @@ OPEN_TO  = "Open to internships and discussing relevant opportunities"
 
 <h4>Languages</h4>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,javascript,c,cpp&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Python-Dark.svg" width="48" height="48" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/TypeScript.svg" width="48" height="48" alt="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/JavaScript.svg" width="48" height="48" alt="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/C.svg" width="48" height="48" alt="C" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/CPP.svg" width="48" height="48" alt="C++" />
 
 <br>
 
 <h4>AI / ML</h4>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,scikitlearn,opencv,langchain,huggingface&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/PyTorch-Dark.svg" width="48" height="48" alt="PyTorch" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/ScikitLearn-Dark.svg" width="48" height="48" alt="Scikit-learn" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/OpenCV-Dark.svg" width="48" height="48" alt="OpenCV" />
+<img src="https://cdn.jsdelivr.net/gh/brunoliratm/skill-icons@main/icons/langchain-dark.svg" width="48" height="48" alt="LangChain" />
+<img src="https://cdn.jsdelivr.net/gh/brunoliratm/skill-icons@main/icons/huggingface-dark.svg" width="48" height="48" alt="Hugging Face" />
 
 <br>
 
 <h4>Web & Databases</h4>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nextjs,nodejs,react,prisma,redis,fastapi,postgresql&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/NextJS-Dark.svg" width="48" height="48" alt="Next.js" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/NodeJS-Dark.svg" width="48" height="48" alt="Node.js" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/React-Dark.svg" width="48" height="48" alt="React" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Prisma.svg" width="48" height="48" alt="Prisma" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Redis-Dark.svg" width="48" height="48" alt="Redis" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/FastAPI.svg" width="48" height="48" alt="FastAPI" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/PostgreSQL-Dark.svg" width="48" height="48" alt="PostgreSQL" />
 
 <br>
 
 <h4>Cloud & Deployment</h4>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ecs,docker,vercel,streamlit&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/aws-ecs.svg" width="48" height="48" alt="AWS ECS" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Docker.svg" width="48" height="48" alt="Docker" />
+<img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Vercel-Dark.svg" width="48" height="48" alt="Vercel" />
+<img src="https://cdn.jsdelivr.net/gh/brunoliratm/skill-icons@main/icons/streamlit-auto.svg" width="48" height="48" alt="Streamlit" />
 
 </div>
+
 
 ### `$ cat achievements.md`
 
