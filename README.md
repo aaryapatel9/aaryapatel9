@@ -110,21 +110,6 @@ OPEN_TO  = "Open to internships and discussing relevant opportunities"
 
 <br>
 
-### `$ cat coding_profiles.md`
-
-<div align="center">
-
-<h3 align="center">LeetCode Contributions</h3>
-
-<p align="center">
-  <a href="https://leetcode.com/u/24bam003/">
-    <img src="https://leetcode-calander-svg.vercel.app/24bam003" width="100%" alt="LeetCode Contributions"/>
-  </a>
-</p>
-</div>
-
-<br>
-
 ### `$ ./analytics.sh`
 
 <div align="center">
