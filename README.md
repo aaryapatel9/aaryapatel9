@@ -36,7 +36,7 @@ projects involving job market analytics, emotion detection, and intelligent reco
 ```bash
 ROLE     = "AI/ML Engineer"
 EXP      = "B.Tech AI/ML, Nirma University (2024–2028)"
-OPEN_TO  = "Open to internships and discussing relevant opportunities"
+OPEN_TO  = "Internships and discussing relevant opportunities"
 ```
 
 <br>
