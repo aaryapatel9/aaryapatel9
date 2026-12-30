@@ -9,7 +9,6 @@
 <br>
 
 ![Degree](https://img.shields.io/badge/B.Tech-AI%20/ML-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
-![University](https://img.shields.io/badge/Nirma%20University-2024--2028-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
 ![Location](https://img.shields.io/badge/Ahmedabad-Gujarat%2C%20India-0D1117?style=flat-square&labelColor=0D1117&color=2EA043&logo=googlemaps&logoColor=2EA043)
 
 <br>
@@ -25,19 +24,6 @@
 ![Stars](https://img.shields.io/github/stars/aaryapatel9?style=flat-square&color=2EA043&labelColor=0D1117&label=Stars)
 
 </div>
-
-<br>
-
-### `$ cat about.md`
-
-AI/ML undergraduate currently pursuing my B.Tech in Artificial Intelligence & Machine Leraning at Nirma University. Skilled in Python, Machine Learning, Deep Learning, NLP, and full-stack development. Experienced in building end-to-end AI applications using Transformers, FastAPI, PostgreSQL, and ReactJS. Developed 
-projects involving job market analytics, emotion detection, and intelligent recommendation systems with strong focus on practical deployment and data-driven solutions. Still early in the journey, still shipping.
-
-```bash
-ROLE     = "AI/ML Engineer"
-EXP      = "B.Tech AI/ML, Nirma University (2024–2028)"
-OPEN_TO  = "Internships and discussing relevant opportunities"
-```
 
 <br>
 
@@ -83,28 +69,6 @@ OPEN_TO  = "Internships and discussing relevant opportunities"
 <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Docker.svg" width="48" height="48" alt="Docker" />
 <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Vercel-Dark.svg" width="48" height="48" alt="Vercel" />
 <img src="https://cdn.jsdelivr.net/gh/brunoliratm/skill-icons@main/icons/streamlit-auto.svg" width="48" height="48" alt="Streamlit" />
-
-</div>
-
-
-### `$ cat achievements.md`
-
-<div align="center">
-
-| Achievement | Detail |
-|---|---|
-|  Academic Performance | 8.27 CGPA|
-|  Problem Solving | 300+ problems solved on LeetCode |
-
-</div>
-
-<br>
-
-### `$ cat education.md`
-
-<div align="center">
-
-[![Education](https://img.shields.io/badge/B.Tech%20AI/ML%20%40%20Nirma%20University-2024--2028-2EA043?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/aaryapatel9)
 
 </div>
 
